@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="248" viewBox="0 0 420 248" role="img" aria-labelledby="title description">
+  <title id="title">MIZUHO irrigation planning</title>
+  <desc id="description">scenario inputs, Site and power limits, Water demand; then scheduling, Baseline vs. revised plan, Compare allocations; then simulation, 3D digital twin replay, Water and energy impact; then review, Explore trade-offs, Ask the RAG assistant.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0l7 3.5L0 7z" fill="#8CCAFF"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="419" height="247" rx="15" fill="#10151F" stroke="#344358"/>
+  <g fill="none" stroke="#8CCAFF" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M193 63h26"/>
+    <path d="M315 104v33"/>
+    <path d="M227 186h-26"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(17 22)">
+      <rect width="176" height="82" rx="10" fill="#171F2D" stroke="#3B485D"/>
+      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#8CCAFF">SCENARIO INPUTS</text>
+      <text x="13" y="47" font-size="14" font-weight="600" fill="#F0F4FC">Site and power limits</text>
+      <text x="13" y="67" font-size="14" fill="#BAC7DA">Water demand</text>
+    </g>
+    <g transform="translate(227 22)">
+      <rect width="176" height="82" rx="10" fill="#171F2D" stroke="#3B485D"/>
+      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#8CCAFF">SCHEDULING</text>
+      <text x="13" y="47" font-size="14" font-weight="600" fill="#F0F4FC">Baseline vs. revised plan</text>
+      <text x="13" y="67" font-size="14" fill="#BAC7DA">Compare allocations</text>
+    </g>
+    <g transform="translate(227 145)">
+      <rect width="176" height="82" rx="10" fill="#171F2D" stroke="#3B485D"/>
+      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#8CCAFF">SIMULATION</text>
+      <text x="13" y="47" font-size="14" font-weight="600" fill="#F0F4FC">3D digital twin replay</text>
+      <text x="13" y="67" font-size="14" fill="#BAC7DA">Water and energy impact</text>
+    </g>
+    <g transform="translate(17 145)">
+      <rect width="176" height="82" rx="10" fill="#1C2637" stroke="#8CCAFF"/>
+      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#8CCAFF">REVIEW</text>
+      <text x="13" y="47" font-size="14" font-weight="600" fill="#F0F4FC">Explore trade-offs</text>
+      <text x="13" y="67" font-size="14" fill="#BAC7DA">Ask the RAG assistant</text>
+    </g>
+  </g>
+</svg>

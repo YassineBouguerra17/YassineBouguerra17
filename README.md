@@ -1,15 +1,10 @@
-<img src="assets/ai-engineering-banner.jpg" width="1200" alt="">
+# Yassine Bouguerra
 
-<h1 align="center">Yassine Bouguerra</h1>
-<p align="center"><strong>AI Engineer</strong> · Agentic systems, retrieval, and applied machine learning</p>
-<p align="center">
-  <a href="#user-content-selected-ai-projects">Projects</a> ·
-  <a href="#user-content-inside-boussla">System design</a> ·
-  <a href="#user-content-hackathon-results">Hackathons</a> ·
-  <a href="https://www.linkedin.com/in/yassine-bouguerra-136353382/">LinkedIn</a>
-</p>
+**AI Engineer** · Agentic AI, retrieval, and applied machine learning
 
-I study engineering at ESPRIT and build AI systems that turn documents, images, and operational data into decisions people can inspect. My work spans multi-agent workflows, retrieval-augmented generation, computer vision, and simulation.
+I build AI systems at ESPRIT that help people review evidence, find relevant information, and plan around real-world constraints.
+
+[Projects](#user-content-selected-ai-projects) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
 
 ## Selected AI projects
 
@@ -17,33 +12,45 @@ I study engineering at ESPRIT and build AI systems that turn documents, images, 
 
 **AI-assisted case review for public finance.** Boussla reconciles invoices, payments, and supporting documents. Deterministic rules surface discrepancies, LangGraph coordinates document analysis and retrieval, and reviewers can inspect the evidence and request clarification before making a decision.
 
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/boussla-pipeline-compact.svg">
+  <img src="assets/boussla-pipeline.svg" width="936" alt="Boussla workflow. Invoices, payments, and documents feed reconciliation rules and document RAG. A public officer reviews the evidence, requests clarification when needed, and decides.">
+</picture>
+
 `LangGraph` · `RAG` · `Document intelligence` · `Human review`
 
 ### [FairTrace](https://github.com/omarfh111/FairTrace)
 
 **Explainable credit decision support.** FairTrace uses a LangGraph debate workflow to bring together risk, fairness, and borrower trajectory assessments. Qdrant combines dense and sparse retrieval, a regulatory RAG agent surfaces relevant Central Bank of Tunisia guidance, and LangSmith traces the workflow.
 
-`Multi-agent debate` · `Qdrant` · `Hybrid retrieval` · `LangSmith`
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/fairtrace-pipeline-compact.svg">
+  <img src="assets/fairtrace-pipeline.svg" width="936" alt="FairTrace workflow. Hybrid retrieval supplies case and regulatory evidence to LangGraph agents assessing risk, fairness, and borrower trajectory. The system explains its recommendation and logs a LangSmith trace.">
+</picture>
+
+`LangGraph` · `Qdrant` · `Hybrid retrieval` · `LangSmith`
 
 ### [BaronsMarket](https://github.com/omarfh111/BaronsMarket)
 
 **AI for supermarket operations and shopping.** YOLO detects products, CLIP embeddings support visual search, and deep learning classifiers assess food freshness. The platform connects these capabilities with a multi-agent RAG assistant through FastAPI and a Flutter interface. [Project demo](https://www.linkedin.com/posts/emna-karray_artificialintelligence-computervision-activity-7461586152978919424-TaV7)
 
-`YOLO` · `CLIP` · `PyTorch` · `Multi-agent RAG`
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/baronsmarket-pipeline-compact.svg">
+  <img src="assets/baronsmarket-pipeline.svg" width="936" alt="BaronsMarket visual lookup. YOLO detects items in a product photo, CLIP embeds the detected crops, and FAISS finds matching catalog products with brand and price information.">
+</picture>
+
+`YOLO` · `CLIP` · `FAISS` · `PyTorch` · `Multi-agent RAG`
 
 ### [MIZUHO](https://github.com/omarfh111/MIZUHO)
 
 **Irrigation planning during power outages.** A simulation and 3D digital twin let users explore how disruptions affect water delivery. A LangGraph assistant answers questions with hybrid retrieval, and the [solar and IoT workbench](https://github.com/omarfh111/MIZUHO/tree/feat/m2-m3-iot-workbench/tools/m2m3) explores energy and telemetry data.
 
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/mizuho-pipeline-compact.svg">
+  <img src="assets/mizuho-pipeline.svg" width="936" alt="MIZUHO workflow. Site conditions, power limits, and water demand inform baseline and revised irrigation schedules. A digital twin replays both plans so users can compare impacts and ask the RAG assistant about trade-offs.">
+</picture>
+
 `LangGraph` · `Hybrid retrieval` · `Digital twin` · `IoT`
-
-## Inside Boussla
-
-Boussla brings rule-based checks and AI-assisted evidence review into one case workflow. The public officer retains the final decision.
-
-<p align="center">
-  <img src="assets/boussla-workflow.png" width="640" alt="Invoices, payments, and supporting documents go through deterministic checks and document AI with RAG. Both produce evidence and discrepancies that a public officer reviews before deciding.">
-</p>
 
 ## More AI projects
 

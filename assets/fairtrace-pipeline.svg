@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="156" viewBox="0 0 936 156" role="img" aria-labelledby="title description">
+  <title id="title">FairTrace credit review</title>
+  <desc id="description">application, Borrower profile, Credit case; then retrieval, Qdrant hybrid search, Cases and regulations; then agent debate, Risk, fairness, trajectory, LangGraph orchestration; then explanation, Credit recommendation, LangSmith traces.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0l7 3.5L0 7z" fill="#80E4C5"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="935" height="155" rx="15" fill="#10151F" stroke="#344358"/>
+  <g fill="none" stroke="#80E4C5" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M221 78h23"/>
+    <path d="M453 78h23"/>
+    <path d="M685 78h23"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(20 29)">
+      <rect width="201" height="98" rx="10" fill="#171F2D" stroke="#3B485D"/>
+      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#80E4C5">APPLICATION</text>
+      <text x="14" y="54" font-size="15" font-weight="600" fill="#F0F4FC">Borrower profile</text>
+      <text x="14" y="76" font-size="15" fill="#BAC7DA">Credit case</text>
+    </g>
+    <g transform="translate(252 29)">
+      <rect width="201" height="98" rx="10" fill="#171F2D" stroke="#3B485D"/>
+      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#80E4C5">RETRIEVAL</text>
+      <text x="14" y="54" font-size="15" font-weight="600" fill="#F0F4FC">Qdrant hybrid search</text>
+      <text x="14" y="76" font-size="15" fill="#BAC7DA">Cases and regulations</text>
+    </g>
+    <g transform="translate(484 29)">
+      <rect width="201" height="98" rx="10" fill="#171F2D" stroke="#3B485D"/>
+      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#80E4C5">AGENT DEBATE</text>
+      <text x="14" y="54" font-size="15" font-weight="600" fill="#F0F4FC">Risk, fairness, trajectory</text>
+      <text x="14" y="76" font-size="15" fill="#BAC7DA">LangGraph orchestration</text>
+    </g>
+    <g transform="translate(716 29)">
+      <rect width="201" height="98" rx="10" fill="#1C2637" stroke="#80E4C5"/>
+      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#80E4C5">EXPLANATION</text>
+      <text x="14" y="54" font-size="15" font-weight="600" fill="#F0F4FC">Credit recommendation</text>
+      <text x="14" y="76" font-size="15" fill="#BAC7DA">LangSmith traces</text>
+    </g>
+  </g>
+</svg>
