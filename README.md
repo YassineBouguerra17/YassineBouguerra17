@@ -3,9 +3,9 @@
 <h1 align="center">Yassine Bouguerra</h1>
 <p align="center"><strong>AI Engineer</strong> · Agentic systems, retrieval, and applied machine learning</p>
 <p align="center">
-  <a href="#selected-ai-projects">Projects</a> ·
-  <a href="#inside-boussla">System design</a> ·
-  <a href="#hackathon-results">Hackathons</a> ·
+  <a href="#user-content-selected-ai-projects">Projects</a> ·
+  <a href="#user-content-inside-boussla">System design</a> ·
+  <a href="#user-content-hackathon-results">Hackathons</a> ·
   <a href="https://www.linkedin.com/in/yassine-bouguerra-136353382/">LinkedIn</a>
 </p>
 
@@ -41,22 +41,9 @@ I study engineering at ESPRIT and build AI systems that turn documents, images, 
 
 Boussla brings rule-based checks and AI-assisted evidence review into one case workflow. The public officer retains the final decision.
 
-```mermaid
-flowchart TD
-    accTitle: Boussla case review workflow
-    accDescr: Case records feed deterministic checks and AI-assisted analysis. Both produce evidence for a public officer to review.
-    Records["Invoices, payments, and documents"] --> Checks["Deterministic checks"]
-    Records --> Assist["Document analysis and RAG"]
-    Checks --> Review["Case review with evidence"]
-    Assist --> Review
-    Review --> Officer["Public officer decision"]
-    classDef input fill:#0f3d3e,stroke:#55d6be,color:#ffffff
-    classDef stage fill:#233044,stroke:#8496af,color:#ffffff
-    classDef decision fill:#513722,stroke:#edb775,color:#ffffff
-    class Records input
-    class Checks,Assist,Review stage
-    class Officer decision
-```
+<p align="center">
+  <img src="assets/boussla-workflow.png" width="640" alt="Invoices, payments, and supporting documents go through deterministic checks and document AI with RAG. Both produce evidence and discrepancies that a public officer reviews before deciding.">
+</p>
 
 ## More AI projects
 
