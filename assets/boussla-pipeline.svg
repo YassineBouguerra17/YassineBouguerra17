@@ -1,41 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="936" height="156" viewBox="0 0 936 156" role="img" aria-labelledby="title description">
   <title id="title">Boussla case review</title>
   <desc id="description">case records, Invoices and payments, Supporting documents; then evidence checks, Reconciliation rules, Document AI and RAG; then case review, Explain discrepancies, Request clarification; then human decision, Public officer review, Traceable evidence.</desc>
+  <style>
+    .signal { opacity: .22; }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: trace-pulse 6s ease-in-out infinite; }
+      .signal:nth-child(2) { animation-delay: .3s; }
+      .signal:nth-child(3) { animation-delay: .6s; }
+    }
+    @keyframes trace-pulse {
+      0%, 55%, 100% { opacity: .22; }
+      22% { opacity: .74; }
+    }
+  </style>
   <defs>
     <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0l7 3.5L0 7z" fill="#C1ACFF"/>
+      <path d="M0 0l7 3.5L0 7z" fill="#E3B0EE"/>
     </marker>
   </defs>
-  <rect x="0.5" y="0.5" width="935" height="155" rx="15" fill="#10151F" stroke="#344358"/>
-  <g fill="none" stroke="#C1ACFF" stroke-width="1.6" marker-end="url(#arrow)">
+  <rect x="0.5" y="0.5" width="935" height="155" rx="15" fill="#17101F" stroke="#4B355B"/>
+  <g fill="none" stroke="#E3B0EE" stroke-width="1.6" marker-end="url(#arrow)">
     <path d="M221 78h23"/>
     <path d="M453 78h23"/>
     <path d="M685 78h23"/>
   </g>
+  <g fill="none" stroke="#F2CAFF" stroke-width="3.2" stroke-linecap="round" aria-hidden="true">
+    <path class="signal" d="M221 78h23"/>
+    <path class="signal" d="M453 78h23"/>
+    <path class="signal" d="M685 78h23"/>
+  </g>
   <g font-family="Segoe UI, Arial, sans-serif">
     <g transform="translate(20 29)">
-      <rect width="201" height="98" rx="10" fill="#171F2D" stroke="#3B485D"/>
-      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#C1ACFF">CASE RECORDS</text>
-      <text x="14" y="54" font-size="15" font-weight="600" fill="#F0F4FC">Invoices and payments</text>
-      <text x="14" y="76" font-size="15" fill="#BAC7DA">Supporting documents</text>
+      <rect width="201" height="98" rx="10" fill="#21162C" stroke="#533D63"/>
+      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#E3B0EE">CASE RECORDS</text>
+      <text x="14" y="54" font-size="15" font-weight="600" fill="#F6EDF8">Invoices and payments</text>
+      <text x="14" y="76" font-size="15" fill="#CEBBD6">Supporting documents</text>
     </g>
     <g transform="translate(252 29)">
-      <rect width="201" height="98" rx="10" fill="#171F2D" stroke="#3B485D"/>
-      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#C1ACFF">EVIDENCE CHECKS</text>
-      <text x="14" y="54" font-size="15" font-weight="600" fill="#F0F4FC">Reconciliation rules</text>
-      <text x="14" y="76" font-size="15" fill="#BAC7DA">Document AI and RAG</text>
+      <rect width="201" height="98" rx="10" fill="#21162C" stroke="#533D63"/>
+      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#E3B0EE">EVIDENCE CHECKS</text>
+      <text x="14" y="54" font-size="15" font-weight="600" fill="#F6EDF8">Reconciliation rules</text>
+      <text x="14" y="76" font-size="15" fill="#CEBBD6">Document AI and RAG</text>
     </g>
     <g transform="translate(484 29)">
-      <rect width="201" height="98" rx="10" fill="#171F2D" stroke="#3B485D"/>
-      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#C1ACFF">CASE REVIEW</text>
-      <text x="14" y="54" font-size="15" font-weight="600" fill="#F0F4FC">Explain discrepancies</text>
-      <text x="14" y="76" font-size="15" fill="#BAC7DA">Request clarification</text>
+      <rect width="201" height="98" rx="10" fill="#21162C" stroke="#533D63"/>
+      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#E3B0EE">CASE REVIEW</text>
+      <text x="14" y="54" font-size="15" font-weight="600" fill="#F6EDF8">Explain discrepancies</text>
+      <text x="14" y="76" font-size="15" fill="#CEBBD6">Request clarification</text>
     </g>
     <g transform="translate(716 29)">
-      <rect width="201" height="98" rx="10" fill="#1C2637" stroke="#C1ACFF"/>
-      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#C1ACFF">HUMAN DECISION</text>
-      <text x="14" y="54" font-size="15" font-weight="600" fill="#F0F4FC">Public officer review</text>
-      <text x="14" y="76" font-size="15" fill="#BAC7DA">Traceable evidence</text>
+      <rect width="201" height="98" rx="10" fill="#2E1D38" stroke="#E3B0EE"/>
+      <text x="14" y="26" font-size="14" font-weight="700" letter-spacing="0.6" fill="#E3B0EE">HUMAN DECISION</text>
+      <text x="14" y="54" font-size="15" font-weight="600" fill="#F6EDF8">Public officer review</text>
+      <text x="14" y="76" font-size="15" fill="#CEBBD6">Traceable evidence</text>
     </g>
   </g>
 </svg>

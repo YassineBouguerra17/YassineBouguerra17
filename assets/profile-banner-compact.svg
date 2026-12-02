@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="212" viewBox="0 0 420 212" role="img" aria-labelledby="title description">
+  <title id="title">Yassine Bouguerra, AI Engineer</title>
+  <desc id="description">Agentic AI, retrieval, and applied machine learning. A diagram connects evidence, models, and human review.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#211329"/>
+      <stop offset="1" stop-color="#130D1B"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .trace { opacity: .3; }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace { animation: trace-pulse 6.5s ease-in-out infinite; }
+      .trace:nth-child(2) { animation-delay: .55s; }
+    }
+    @keyframes trace-pulse {
+      0%, 65%, 100% { opacity: .3; }
+      30% { opacity: .8; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="419" height="211" rx="15" fill="url(#surface)" stroke="#573D67"/>
+  <path d="M23 31v87" stroke="#D8A7E8" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="38" y="63" fill="#F6EDF8" font-size="34" font-weight="700">Yassine Bouguerra</text>
+    <text x="39" y="93" fill="#E3B0EE" font-size="20" font-weight="650">AI Engineer</text>
+    <text x="39" y="117" fill="#CEBBD6" font-size="15">Agentic AI · retrieval · applied machine learning</text>
+  </g>
+  <rect x="20" y="140" width="380" height="50" rx="8" fill="#1C1427" stroke="#4B355B"/>
+  <g fill="none" stroke="#86669A" stroke-width="1.6">
+    <path d="M130 165h22l5-5m-5 5 5 5"/>
+    <path d="M241 165h21l5-5m-5 5 5 5"/>
+  </g>
+  <g fill="none" stroke="#EDCCF8" stroke-linecap="round" stroke-width="2.6">
+    <path class="trace" d="M130 165h22"/>
+    <path class="trace" d="M241 165h21"/>
+  </g>
+  <g fill="#EEDAF4" font-family="Consolas, ui-monospace, monospace" font-size="14" font-weight="600">
+    <text x="41" y="170">Evidence</text>
+    <text x="177" y="170">Models</text>
+    <text x="286" y="170">Human review</text>
+  </g>
+</svg>

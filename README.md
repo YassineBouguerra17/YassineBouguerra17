@@ -1,10 +1,13 @@
-# Yassine Bouguerra
-
-**AI Engineer** · Agentic AI, retrieval, and applied machine learning
+<h1>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile-banner-compact.svg">
+    <img src="assets/profile-banner.svg" width="936" alt="Yassine Bouguerra, AI Engineer. Agentic AI, retrieval, and applied machine learning.">
+  </picture>
+</h1>
 
 I build AI systems at ESPRIT that help people review evidence, find relevant information, and plan around real-world constraints.
 
-[Projects](#user-content-selected-ai-projects) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
+[Projects](#user-content-selected-ai-projects) · [Toolkit](#user-content-engineering-toolkit) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
 
 ## Selected AI projects
 
@@ -58,6 +61,12 @@ I build AI systems at ESPRIT that help people review evidence, find relevant inf
 - **[Gabesi-AIGuardian](https://github.com/omarfh111/Gabesi-AIGuardian)** — An environmental intelligence prototype for Gabès that combines geospatial analysis and agentic RAG for pollution monitoring, citizen reporting, and agriculture planning.
 - **[SANAD](https://github.com/Asembris/EspritMaratech2026-Barons)** — A voice-first accessibility platform for banking and shopping. It combines a conversational assistant with hands-free navigation for people with limited vision or mobility.
 - **[Association Analytics](https://github.com/omarfh111/AI-Powered-Association-Analysis-System)** — Supervised prediction, unsupervised clustering, and Power BI dashboards for exploring France’s national registry of associations.
+
+## Engineering toolkit
+
+- **Agents and evaluation** · Python, LangGraph, and LangSmith for orchestration, regulatory RAG, and workflow traces. [FairTrace evaluation](https://github.com/omarfh111/FairTrace/tree/main/evaluation)
+- **Retrieval** · Qdrant for dense and sparse search, FAISS for visual catalog matching. [MarketLens retrieval branch](https://github.com/omarfh111/MarketLens/tree/pillar_3)
+- **Computer vision and delivery** · YOLO and CLIP for product recognition and search. FastAPI and Flutter connect the models to the application. [BaronsMarket architecture](https://github.com/omarfh111/BaronsMarket/blob/main/docs/ARCHITECTURE.md)
 
 ## Hackathon results
 

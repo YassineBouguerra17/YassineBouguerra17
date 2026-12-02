@@ -1,41 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="248" viewBox="0 0 420 248" role="img" aria-labelledby="title description">
   <title id="title">BaronsMarket product lookup</title>
   <desc id="description">camera input, Product photo, Flutter app; then object detection, YOLO locates products, Extracts product crops; then visual search, CLIP image embeddings, FAISS catalog lookup; then catalog match, Product, brand, price, Closest results.</desc>
+  <style>
+    .signal { opacity: .22; }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: trace-pulse 6s ease-in-out infinite; }
+      .signal:nth-child(2) { animation-delay: .3s; }
+      .signal:nth-child(3) { animation-delay: .6s; }
+    }
+    @keyframes trace-pulse {
+      0%, 55%, 100% { opacity: .22; }
+      22% { opacity: .74; }
+    }
+  </style>
   <defs>
     <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0l7 3.5L0 7z" fill="#FFCB82"/>
+      <path d="M0 0l7 3.5L0 7z" fill="#E3B0EE"/>
     </marker>
   </defs>
-  <rect x="0.5" y="0.5" width="419" height="247" rx="15" fill="#10151F" stroke="#344358"/>
-  <g fill="none" stroke="#FFCB82" stroke-width="1.6" marker-end="url(#arrow)">
+  <rect x="0.5" y="0.5" width="419" height="247" rx="15" fill="#17101F" stroke="#4B355B"/>
+  <g fill="none" stroke="#E3B0EE" stroke-width="1.6" marker-end="url(#arrow)">
     <path d="M193 63h26"/>
     <path d="M315 104v33"/>
     <path d="M227 186h-26"/>
   </g>
+  <g fill="none" stroke="#F2CAFF" stroke-width="3.2" stroke-linecap="round" aria-hidden="true">
+    <path class="signal" d="M193 63h26"/>
+    <path class="signal" d="M315 104v33"/>
+    <path class="signal" d="M227 186h-26"/>
+  </g>
   <g font-family="Segoe UI, Arial, sans-serif">
     <g transform="translate(17 22)">
-      <rect width="176" height="82" rx="10" fill="#171F2D" stroke="#3B485D"/>
-      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#FFCB82">CAMERA INPUT</text>
-      <text x="13" y="47" font-size="14" font-weight="600" fill="#F0F4FC">Product photo</text>
-      <text x="13" y="67" font-size="14" fill="#BAC7DA">Flutter app</text>
+      <rect width="176" height="82" rx="10" fill="#21162C" stroke="#533D63"/>
+      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#E3B0EE">CAMERA INPUT</text>
+      <text x="13" y="47" font-size="14" font-weight="600" fill="#F6EDF8">Product photo</text>
+      <text x="13" y="67" font-size="14" fill="#CEBBD6">Flutter app</text>
     </g>
     <g transform="translate(227 22)">
-      <rect width="176" height="82" rx="10" fill="#171F2D" stroke="#3B485D"/>
-      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#FFCB82">OBJECT DETECTION</text>
-      <text x="13" y="47" font-size="14" font-weight="600" fill="#F0F4FC">YOLO locates products</text>
-      <text x="13" y="67" font-size="14" fill="#BAC7DA">Extracts product crops</text>
+      <rect width="176" height="82" rx="10" fill="#21162C" stroke="#533D63"/>
+      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#E3B0EE">OBJECT DETECTION</text>
+      <text x="13" y="47" font-size="14" font-weight="600" fill="#F6EDF8">YOLO locates products</text>
+      <text x="13" y="67" font-size="14" fill="#CEBBD6">Extracts product crops</text>
     </g>
     <g transform="translate(227 145)">
-      <rect width="176" height="82" rx="10" fill="#171F2D" stroke="#3B485D"/>
-      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#FFCB82">VISUAL SEARCH</text>
-      <text x="13" y="47" font-size="14" font-weight="600" fill="#F0F4FC">CLIP image embeddings</text>
-      <text x="13" y="67" font-size="14" fill="#BAC7DA">FAISS catalog lookup</text>
+      <rect width="176" height="82" rx="10" fill="#21162C" stroke="#533D63"/>
+      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#E3B0EE">VISUAL SEARCH</text>
+      <text x="13" y="47" font-size="14" font-weight="600" fill="#F6EDF8">CLIP image embeddings</text>
+      <text x="13" y="67" font-size="14" fill="#CEBBD6">FAISS catalog lookup</text>
     </g>
     <g transform="translate(17 145)">
-      <rect width="176" height="82" rx="10" fill="#1C2637" stroke="#FFCB82"/>
-      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#FFCB82">CATALOG MATCH</text>
-      <text x="13" y="47" font-size="14" font-weight="600" fill="#F0F4FC">Product, brand, price</text>
-      <text x="13" y="67" font-size="14" fill="#BAC7DA">Closest results</text>
+      <rect width="176" height="82" rx="10" fill="#2E1D38" stroke="#E3B0EE"/>
+      <text x="13" y="23" font-size="13" font-weight="700" letter-spacing="0.6" fill="#E3B0EE">CATALOG MATCH</text>
+      <text x="13" y="47" font-size="14" font-weight="600" fill="#F6EDF8">Product, brand, price</text>
+      <text x="13" y="67" font-size="14" fill="#CEBBD6">Closest results</text>
     </g>
   </g>
 </svg>
