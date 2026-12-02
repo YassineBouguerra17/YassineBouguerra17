@@ -1,6 +1,8 @@
 <h1>
   <picture>
+    <source media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="assets/profile-banner-compact.webp" type="image/webp">
     <source media="(max-width: 600px)" srcset="assets/profile-banner-compact.svg">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile-banner.webp" type="image/webp">
     <img src="assets/profile-banner.svg" width="936" alt="Yassine Bouguerra, AI Engineer. Agentic AI, retrieval, and applied machine learning.">
   </picture>
 </h1>
@@ -16,7 +18,9 @@ I build AI systems at ESPRIT that help people review evidence, find relevant inf
 **AI-assisted case review for public finance.** Boussla reconciles invoices, payments, and supporting documents. Deterministic rules surface discrepancies, LangGraph coordinates document analysis and retrieval, and reviewers can inspect the evidence and request clarification before making a decision.
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="assets/boussla-pipeline-compact.webp" type="image/webp">
   <source media="(max-width: 600px)" srcset="assets/boussla-pipeline-compact.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/boussla-pipeline.webp" type="image/webp">
   <img src="assets/boussla-pipeline.svg" width="936" alt="Boussla workflow. Invoices, payments, and documents feed reconciliation rules and document RAG. A public officer reviews the evidence, requests clarification when needed, and decides.">
 </picture>
 
