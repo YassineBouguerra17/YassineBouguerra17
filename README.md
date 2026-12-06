@@ -1,7 +1,7 @@
 <h1>
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/garage-identity-compact.jpg">
-    <img src="assets/garage-identity.jpg" width="936" alt="Yassine Bouguerra, AI Engineer. Agentic AI, RAG, and applied machine learning.">
+    <source media="(max-width: 600px)" srcset="assets/garage-quiet-compact.jpg">
+    <img src="assets/garage-quiet.jpg" width="936" alt="Yassine Bouguerra, AI Engineer. Agentic AI, RAG, and applied machine learning.">
   </picture>
 </h1>
 
