@@ -7,9 +7,22 @@
   </picture>
 </h1>
 
-I build AI systems at ESPRIT that help people review evidence, find relevant information, and plan around real-world constraints.
+I’m an AI engineering student at ESPRIT. I build Python systems for serving models, retrieving evidence, and evaluating decisions under real-world constraints.
 
-[Projects](#user-content-selected-ai-projects) · [Toolkit](#user-content-engineering-toolkit) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
+[Gateway](#user-content-api-and-ai-gateway) · [Projects](#user-content-selected-ai-projects) · [Code samples](#user-content-code-samples) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
+
+```yaml
+engineering:
+  serve: [Python, FastAPI, APISIX]
+  retrieve: [LangGraph, Qdrant, FAISS]
+  evaluate: [forecast baselines, failure tests]
+```
+
+## API and AI gateway
+
+**NEXT STEP internship · June–August 2026.** The gateway routes REST APIs and OpenAI-compatible model traffic, including a local model served through Ollama. I built the FastAPI control plane for Apache APISIX and implemented application quotas, model fallback, and monitoring. I tested the Docker-based prototype against failure scenarios.
+
+`Python` · `FastAPI` · `Apache APISIX` · `Prometheus` · `Grafana`
 
 ## Selected AI projects
 
@@ -59,6 +72,22 @@ I build AI systems at ESPRIT that help people review evidence, find relevant inf
 
 `LangGraph` · `Hybrid retrieval` · `Digital twin` · `IoT`
 
+<details>
+<summary>Run a forecast on the bundled MIZUHO telemetry</summary>
+
+From `tools/m2m3` on the workbench branch, follow the setup instructions and run this command with the workbench’s Python environment active.
+
+```bash
+python -m mizu_energy forecast \
+  --site jendouba-pilote \
+  --telemetry data/telemetry/sample.csv \
+  --as-of 2026-11-20T18:00:00+01:00
+```
+
+The workbench produces a 24-hour load forecast. Its evaluation compares ridge regression with a same-hour-last-week baseline, and it reports `insufficient_history` when the input is too sparse. [Setup and sample data](https://github.com/omarfh111/MIZUHO/tree/feat/m2-m3-iot-workbench/tools/m2m3#readme) · [Forecast tests](https://github.com/omarfh111/MIZUHO/blob/729e84dab86252cc79d4b059a31958ff585e604c/tools/m2m3/tests/test_forecast.py)
+
+</details>
+
 ## More AI projects
 
 - **[MarketLens](https://github.com/omarfh111/MarketLens)** — A retail intelligence assistant that uses image indexing, hybrid retrieval, and context refinement for conversational product discovery. [Retrieval implementation](https://github.com/omarfh111/MarketLens/tree/pillar_3)
@@ -66,11 +95,11 @@ I build AI systems at ESPRIT that help people review evidence, find relevant inf
 - **[SANAD](https://github.com/Asembris/EspritMaratech2026-Barons)** — A voice-first accessibility platform for banking and shopping. It combines a conversational assistant with hands-free navigation for people with limited vision or mobility.
 - **[Association Analytics](https://github.com/omarfh111/AI-Powered-Association-Analysis-System)** — Supervised prediction, unsupervised clustering, and Power BI dashboards for exploring France’s national registry of associations.
 
-## Engineering toolkit
+## Code samples
 
-- **Agents and evaluation** · Python, LangGraph, and LangSmith for orchestration, regulatory RAG, and workflow traces. [FairTrace evaluation](https://github.com/omarfh111/FairTrace/tree/main/evaluation)
-- **Retrieval** · Qdrant for dense and sparse search, FAISS for visual catalog matching. [MarketLens retrieval branch](https://github.com/omarfh111/MarketLens/tree/pillar_3)
-- **Computer vision and delivery** · YOLO and CLIP for product recognition and search. FastAPI and Flutter connect the models to the application. [BaronsMarket architecture](https://github.com/omarfh111/BaronsMarket/blob/main/docs/ARCHITECTURE.md)
+- **Forecast evaluation** · Compare a ridge model with a seasonal baseline and check how forecasts behave with limited data. [MIZUHO forecast tests](https://github.com/omarfh111/MIZUHO/blob/729e84dab86252cc79d4b059a31958ff585e604c/tools/m2m3/tests/test_forecast.py)
+- **Hybrid retrieval** · Combine search modes, refine the context, and check confidence before using catalog matches. [MarketLens implementation](https://github.com/omarfh111/MarketLens/commit/d0c26c813031dc5c8536818ee5892729d16ce578)
+- **Evidence provenance** · Surface where an observation came from and what evidence is still needed in a review interface. [Boussla implementation](https://github.com/omarfh111/Boussla/commit/1b6e4691e108)
 
 ## Hackathon results
 
