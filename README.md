@@ -1,11 +1,9 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/garage-banner-compact.jpg">
-  <img src="assets/garage-banner.jpg" width="936" alt="Dark plum sports coupe in a violet-lit pit garage.">
-</picture>
-
-# Yassine Bouguerra
-
-**AI Engineer** · Agentic AI, retrieval, and applied machine learning
+<h1>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/garage-identity-compact.jpg">
+    <img src="assets/garage-identity.jpg" width="936" alt="Yassine Bouguerra, AI Engineer. Agentic AI, RAG, and applied machine learning.">
+  </picture>
+</h1>
 
 I’m an AI engineering student at ESPRIT. I build Python systems for serving models, retrieving evidence, and evaluating decisions under real-world constraints.
 
