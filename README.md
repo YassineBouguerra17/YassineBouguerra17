@@ -7,7 +7,7 @@
 
 I’m an AI engineering student at ESPRIT. I build Python systems for serving models, retrieving evidence, and evaluating decisions under real-world constraints.
 
-[Gateway](#user-content-api-and-ai-gateway) · [Projects](#user-content-selected-ai-projects) · [Code samples](#user-content-code-samples) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
+[Gateway](#user-content-api-and-ai-gateway) · [Projects](#user-content-selected-ai-projects) · [Tech stack](#user-content-tech-stack) · [Code samples](#user-content-code-samples) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
 
 ```yaml
 engineering:
@@ -25,7 +25,7 @@ engineering:
 
 **NEXT STEP internship · June–August 2026.** The gateway routes REST APIs and OpenAI-compatible model traffic, including a local model served through Ollama. I built the FastAPI control plane for Apache APISIX and implemented application quotas, model fallback, and monitoring. I tested the Docker-based prototype against failure scenarios.
 
-`Python` · `FastAPI` · `Apache APISIX` · `Prometheus` · `Grafana`
+![Python](assets/stack/python.svg) ![FastAPI](assets/stack/fastapi.svg) ![Apache APISIX](assets/stack/apache-apisix.svg) ![Ollama](assets/stack/ollama.svg) ![Docker](assets/stack/docker.svg) ![Prometheus](assets/stack/prometheus.svg) ![Grafana](assets/stack/grafana.svg)
 
 ## Selected AI projects<img src="assets/garage-gauge.svg" width="26" height="24" align="absmiddle" alt="">
 
@@ -40,7 +40,7 @@ engineering:
   <img src="assets/boussla-pipeline.svg" width="936" alt="Boussla workflow. Invoices, payments, and documents feed reconciliation rules and document RAG. A public officer reviews the evidence, requests clarification when needed, and decides.">
 </picture>
 
-`LangGraph` · `RAG` · `Document intelligence` · `Human review`
+![LangGraph](assets/stack/langgraph.svg) ![RAG](assets/stack/rag.svg) ![React](assets/stack/react.svg) ![TypeScript](assets/stack/typescript.svg)
 
 ### [FairTrace](https://github.com/omarfh111/FairTrace)
 
@@ -51,7 +51,7 @@ engineering:
   <img src="assets/fairtrace-pipeline.svg" width="936" alt="FairTrace workflow. Hybrid retrieval supplies case and regulatory evidence to LangGraph agents assessing risk, fairness, and borrower trajectory. The system explains its recommendation and logs a LangSmith trace.">
 </picture>
 
-`LangGraph` · `Qdrant` · `Hybrid retrieval` · `LangSmith`
+![LangGraph](assets/stack/langgraph.svg) ![Qdrant](assets/stack/qdrant.svg) ![LangSmith](assets/stack/langsmith.svg) ![RAG](assets/stack/rag.svg)
 
 ### [BaronsMarket](https://github.com/omarfh111/BaronsMarket)
 
@@ -62,7 +62,7 @@ engineering:
   <img src="assets/baronsmarket-pipeline.svg" width="936" alt="BaronsMarket visual lookup. YOLO detects items in a product photo, CLIP embeds the detected crops, and FAISS finds matching catalog products with brand and price information.">
 </picture>
 
-`YOLO` · `CLIP` · `FAISS` · `PyTorch` · `Multi-agent RAG`
+![YOLO](assets/stack/yolo.svg) ![CLIP](assets/stack/clip.svg) ![FAISS](assets/stack/faiss.svg) ![PyTorch](assets/stack/pytorch.svg) ![Flutter](assets/stack/flutter.svg)
 
 ### [MIZUHO](https://github.com/omarfh111/MIZUHO)
 
@@ -73,7 +73,7 @@ engineering:
   <img src="assets/mizuho-pipeline.svg" width="936" alt="MIZUHO workflow. Site conditions, power limits, and water demand inform baseline and revised irrigation schedules. A digital twin replays both plans so users can compare impacts and ask the RAG assistant about trade-offs.">
 </picture>
 
-`LangGraph` · `Hybrid retrieval` · `Digital twin` · `IoT`
+![Python](assets/stack/python.svg) ![LangGraph](assets/stack/langgraph.svg) ![Qdrant](assets/stack/qdrant.svg) ![NVIDIA Nemotron](assets/stack/nemotron.svg)
 
 <details>
 <summary>Run a forecast on the bundled MIZUHO telemetry</summary>
@@ -110,3 +110,25 @@ The workbench produces a 24-hour load forecast. Its evaluation compares ridge re
 - **SANAD** · Second place, MaraTech 2026. [Team project](https://github.com/Asembris/EspritMaratech2026-Barons#readme)
 - **AEGIS** · Second place, IEEE LUMEN 2.0 SaaS Space Challenge, with a space mission control prototype for orbital tracking, spacecraft diagnostics, and lunar energy scheduling. [Team announcement](https://tn.linkedin.com/in/omar-fkihhassen)
 - **FairTrace** · Vectors in Orbit finalist. [Team announcement](https://tn.linkedin.com/in/akramayari/ar)
+
+## Tech stack
+
+Tools from my internship, coursework, and team projects.
+
+**Languages**<br>
+![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg) ![JavaScript](assets/stack/javascript.svg) ![SQL](assets/stack/sql.svg) ![C](assets/stack/c.svg) ![C++](assets/stack/cpp.svg)
+
+**AI agents and retrieval**<br>
+![LangGraph](assets/stack/langgraph.svg) ![LangChain](assets/stack/langchain.svg) ![LangSmith](assets/stack/langsmith.svg) ![RAG](assets/stack/rag.svg) ![Qdrant](assets/stack/qdrant.svg) ![FAISS](assets/stack/faiss.svg) ![Ollama](assets/stack/ollama.svg) ![NVIDIA Nemotron](assets/stack/nemotron.svg)
+
+**Machine learning, vision, and analytics**<br>
+![PyTorch](assets/stack/pytorch.svg) ![scikit-learn](assets/stack/scikit-learn.svg) ![YOLO](assets/stack/yolo.svg) ![CLIP](assets/stack/clip.svg) ![Power BI](assets/stack/power-bi.svg)
+
+**Backend and data**<br>
+![FastAPI](assets/stack/fastapi.svg) ![Apache APISIX](assets/stack/apache-apisix.svg) ![Django](assets/stack/django.svg) ![PostgreSQL](assets/stack/postgresql.svg) ![Redis](assets/stack/redis.svg)
+
+**Interfaces**<br>
+![React](assets/stack/react.svg) ![Vite](assets/stack/vite.svg) ![Flutter](assets/stack/flutter.svg)
+
+**Containers and observability**<br>
+![Docker](assets/stack/docker.svg) ![Prometheus](assets/stack/prometheus.svg) ![Grafana](assets/stack/grafana.svg)
