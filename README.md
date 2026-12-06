@@ -9,7 +9,7 @@
 
 I’m an AI engineering student at ESPRIT. I build Python systems for serving models, retrieving evidence, and evaluating decisions under real-world constraints.
 
-[Gateway](#user-content-api-and-ai-gateway) · [Projects](#user-content-selected-ai-projects) · [Code samples](#user-content-code-samples) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
+[Gateway](#user-content-api-and-ai-gateway) · [Automotive](#user-content-automotive-ai) · [Projects](#user-content-selected-ai-projects) · [Code samples](#user-content-code-samples) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
 
 ```yaml
 engineering:
@@ -23,6 +23,17 @@ engineering:
 **NEXT STEP internship · June–August 2026.** The gateway routes REST APIs and OpenAI-compatible model traffic, including a local model served through Ollama. I built the FastAPI control plane for Apache APISIX and implemented application quotas, model fallback, and monitoring. I tested the Docker-based prototype against failure scenarios.
 
 `Python` · `FastAPI` · `Apache APISIX` · `Prometheus` · `Grafana`
+
+## Automotive AI
+
+**[DeepDrive](https://github.com/omarfh111/DeepDrive)** is a team project that brings my interest in cars into AI engineering. The platform uses YOLOv8 and Roboflow to analyze dashboard icons and vehicle condition. An AI advisor powered by CrewAI and LangChain helps buyers explore vehicles based on their needs and budget.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/deepdrive-dashboard-compact.svg">
+  <img src="assets/deepdrive-dashboard.svg" width="936" alt="DeepDrive instrument panel with an original vehicle schematic and three capabilities: dashboard icon recognition with YOLOv8 and Roboflow, computer vision for vehicle condition, and buying advice with CrewAI and LangChain.">
+</picture>
+
+[Project README](https://github.com/omarfh111/DeepDrive#readme) · [Django sprint branch](https://github.com/omarfh111/DeepDrive/tree/yassine-sprint2)
 
 ## Selected AI projects
 
