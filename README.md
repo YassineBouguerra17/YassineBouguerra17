@@ -1,15 +1,15 @@
-<h1>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="assets/profile-banner-compact.webp" type="image/webp">
-    <source media="(max-width: 600px)" srcset="assets/profile-banner-compact.svg">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile-banner.webp" type="image/webp">
-    <img src="assets/profile-banner.svg" width="936" alt="Yassine Bouguerra, AI Engineer. Agentic AI, retrieval, and applied machine learning.">
-  </picture>
-</h1>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/garage-banner-compact.jpg">
+  <img src="assets/garage-banner.jpg" width="936" alt="Dark plum sports coupe in a violet-lit pit garage.">
+</picture>
+
+# Yassine Bouguerra
+
+**AI Engineer** · Agentic AI, retrieval, and applied machine learning
 
 I’m an AI engineering student at ESPRIT. I build Python systems for serving models, retrieving evidence, and evaluating decisions under real-world constraints.
 
-[Gateway](#user-content-api-and-ai-gateway) · [Automotive](#user-content-automotive-ai) · [Projects](#user-content-selected-ai-projects) · [Code samples](#user-content-code-samples) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
+[Gateway](#user-content-api-and-ai-gateway) · [Projects](#user-content-selected-ai-projects) · [Code samples](#user-content-code-samples) · [Hackathons](#user-content-hackathon-results) · [LinkedIn](https://www.linkedin.com/in/yassine-bouguerra-136353382/)
 
 ```yaml
 engineering:
@@ -18,24 +18,18 @@ engineering:
   evaluate: [forecast baselines, failure tests]
 ```
 
-## API and AI gateway
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/pit-lane-static.svg">
+  <img src="assets/pit-lane.gif" width="936" alt="">
+</picture>
+
+## API and AI gateway<img src="assets/garage-engine.svg" width="26" height="24" align="absmiddle" alt="">
 
 **NEXT STEP internship · June–August 2026.** The gateway routes REST APIs and OpenAI-compatible model traffic, including a local model served through Ollama. I built the FastAPI control plane for Apache APISIX and implemented application quotas, model fallback, and monitoring. I tested the Docker-based prototype against failure scenarios.
 
 `Python` · `FastAPI` · `Apache APISIX` · `Prometheus` · `Grafana`
 
-## Automotive AI
-
-**[DeepDrive](https://github.com/omarfh111/DeepDrive)** is a team project that brings my interest in cars into AI engineering. The platform uses YOLOv8 and Roboflow to analyze dashboard icons and vehicle condition. An AI advisor powered by CrewAI and LangChain helps buyers explore vehicles based on their needs and budget.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/deepdrive-dashboard-compact.svg">
-  <img src="assets/deepdrive-dashboard.svg" width="936" alt="DeepDrive instrument panel with an original vehicle schematic and three capabilities: dashboard icon recognition with YOLOv8 and Roboflow, computer vision for vehicle condition, and buying advice with CrewAI and LangChain.">
-</picture>
-
-[Project README](https://github.com/omarfh111/DeepDrive#readme) · [Django sprint branch](https://github.com/omarfh111/DeepDrive/tree/yassine-sprint2)
-
-## Selected AI projects
+## Selected AI projects<img src="assets/garage-gauge.svg" width="26" height="24" align="absmiddle" alt="">
 
 ### [Boussla](https://github.com/omarfh111/Boussla)
 
@@ -99,20 +93,20 @@ The workbench produces a 24-hour load forecast. Its evaluation compares ridge re
 
 </details>
 
-## More AI projects
+## More AI projects<img src="assets/garage-wheel.svg" width="26" height="24" align="absmiddle" alt="">
 
 - **[MarketLens](https://github.com/omarfh111/MarketLens)** — A retail intelligence assistant that uses image indexing, hybrid retrieval, and context refinement for conversational product discovery. [Retrieval implementation](https://github.com/omarfh111/MarketLens/tree/pillar_3)
 - **[Gabesi-AIGuardian](https://github.com/omarfh111/Gabesi-AIGuardian)** — An environmental intelligence prototype for Gabès that combines geospatial analysis and agentic RAG for pollution monitoring, citizen reporting, and agriculture planning.
 - **[SANAD](https://github.com/Asembris/EspritMaratech2026-Barons)** — A voice-first accessibility platform for banking and shopping. It combines a conversational assistant with hands-free navigation for people with limited vision or mobility.
 - **[Association Analytics](https://github.com/omarfh111/AI-Powered-Association-Analysis-System)** — Supervised prediction, unsupervised clustering, and Power BI dashboards for exploring France’s national registry of associations.
 
-## Code samples
+## Code samples<img src="assets/garage-wrench.svg" width="26" height="24" align="absmiddle" alt="">
 
 - **Forecast evaluation** · Compare a ridge model with a seasonal baseline and check how forecasts behave with limited data. [MIZUHO forecast tests](https://github.com/omarfh111/MIZUHO/blob/729e84dab86252cc79d4b059a31958ff585e604c/tools/m2m3/tests/test_forecast.py)
 - **Hybrid retrieval** · Combine search modes, refine the context, and check confidence before using catalog matches. [MarketLens implementation](https://github.com/omarfh111/MarketLens/commit/d0c26c813031dc5c8536818ee5892729d16ce578)
 - **Evidence provenance** · Surface where an observation came from and what evidence is still needed in a review interface. [Boussla implementation](https://github.com/omarfh111/Boussla/commit/1b6e4691e108)
 
-## Hackathon results
+## Hackathon results<img src="assets/garage-flag.svg" width="26" height="24" align="absmiddle" alt="">
 
 - **Boussla** · Third place, 2026 National Hackathon on AI and Public Finance. [Team announcement](https://tn.linkedin.com/in/omar-fkihhassen)
 - **SANAD** · Second place, MaraTech 2026. [Team project](https://github.com/Asembris/EspritMaratech2026-Barons#readme)
